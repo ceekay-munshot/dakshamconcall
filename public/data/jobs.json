@@ -1649,8 +1649,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "REFEX": {
-      "status": "running",
-      "started_at": "2026-11-29T02:53:29.378Z"
+      "status": "failed",
+      "finished_at": "2026-11-29T02:53:34.571Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SOUTHBANK": {
       "status": "failed",
