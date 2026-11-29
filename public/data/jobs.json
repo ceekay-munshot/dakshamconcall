@@ -1313,8 +1313,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SPECIALITY": {
-      "status": "running",
-      "started_at": "2026-11-29T02:49:33.617Z"
+      "status": "failed",
+      "finished_at": "2026-11-29T02:49:38.367Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "VOEPL": {
       "status": "done",
