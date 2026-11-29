@@ -1487,8 +1487,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "MEESHO": {
-      "status": "running",
-      "started_at": "2026-11-29T02:50:57.540Z"
+      "status": "failed",
+      "finished_at": "2026-11-29T02:51:02.417Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TORNTPHARM": {
       "status": "failed",
