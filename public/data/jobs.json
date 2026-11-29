@@ -1817,8 +1817,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TATAPOWER": {
-      "status": "running",
-      "started_at": "2026-11-29T02:55:29.022Z"
+      "status": "failed",
+      "finished_at": "2026-11-29T02:55:35.264Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SANSERA": {
       "status": "done",
