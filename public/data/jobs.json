@@ -1403,8 +1403,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "MPHASIS": {
-      "status": "running",
-      "started_at": "2026-11-29T02:50:16.650Z"
+      "status": "failed",
+      "finished_at": "2026-11-29T02:50:21.904Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "GAJA": {
       "status": "failed",
