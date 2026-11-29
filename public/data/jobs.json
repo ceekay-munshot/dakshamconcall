@@ -1511,8 +1511,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SYNGENE": {
-      "status": "running",
-      "started_at": "2026-11-29T02:51:32.460Z"
+      "status": "failed",
+      "finished_at": "2026-11-29T02:51:38.173Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TATATECH": {
       "status": "failed",
