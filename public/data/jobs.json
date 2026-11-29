@@ -1499,8 +1499,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "ROSSARI": {
-      "status": "running",
-      "started_at": "2026-11-29T02:51:16.445Z"
+      "status": "failed",
+      "finished_at": "2026-11-29T02:51:23.243Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "ETERNAL": {
       "status": "failed",
