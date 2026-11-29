@@ -1289,8 +1289,10 @@
       "source": "transcript"
     },
     "BANKBARODA": {
-      "status": "running",
-      "started_at": "2026-11-29T02:49:05.493Z"
+      "status": "failed",
+      "finished_at": "2026-11-29T02:49:11.603Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "MAHLOG": {
       "status": "failed",
