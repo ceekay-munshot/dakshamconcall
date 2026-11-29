@@ -1151,8 +1151,10 @@
       "message": "Screener has no AI summary and no transcript for ARVIND's latest concall yet. We'll keep checking — it appears here automatically once either is published."
     },
     "AARTIIND": {
-      "status": "running",
-      "started_at": "2026-11-29T02:47:49.966Z"
+      "status": "failed",
+      "finished_at": "2026-11-29T02:47:55.212Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "PRAJIND": {
       "status": "failed",
