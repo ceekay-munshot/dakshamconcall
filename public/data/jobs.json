@@ -743,8 +743,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "GODREJCP": {
-      "status": "running",
-      "started_at": "2026-11-30T03:31:15.336Z"
+      "status": "failed",
+      "finished_at": "2026-11-30T03:31:20.790Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "PYRAMID": {
       "status": "failed",
