@@ -857,8 +857,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "LTFOODS": {
-      "status": "running",
-      "started_at": "2026-12-01T10:31:44.987Z"
+      "status": "failed",
+      "finished_at": "2026-12-01T10:31:51.023Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "NATCOPHARM": {
       "status": "done",
