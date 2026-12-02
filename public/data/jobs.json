@@ -467,8 +467,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "ORIENTCEM": {
-      "status": "running",
-      "started_at": "2026-12-02T17:21:57.356Z"
+      "status": "failed",
+      "finished_at": "2026-12-02T17:22:04.529Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "OLAELEC": {
       "status": "failed",
