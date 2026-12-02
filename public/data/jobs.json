@@ -665,8 +665,10 @@
       "source": "transcript"
     },
     "SAMMAANCAP": {
-      "status": "running",
-      "started_at": "2026-12-02T07:44:48.748Z"
+      "status": "failed",
+      "finished_at": "2026-12-02T07:44:55.715Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "KPITTECH": {
       "status": "failed",
