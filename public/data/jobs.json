@@ -599,8 +599,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "DELHIVERY": {
-      "status": "running",
-      "started_at": "2026-12-04T18:54:00.998Z"
+      "status": "failed",
+      "finished_at": "2026-12-04T18:54:06.681Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "APOLLO": {
       "status": "failed",
