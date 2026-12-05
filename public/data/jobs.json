@@ -869,8 +869,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "NATCOPHARM": {
-      "status": "running",
-      "started_at": "2026-12-05T03:21:28.379Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:21:35.251Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "HDFCBANK": {
       "status": "failed",
