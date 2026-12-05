@@ -1985,8 +1985,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "RPEL": {
-      "status": "running",
-      "started_at": "2026-12-05T03:17:19.546Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:17:24.439Z",
+      "error": "Found concalls but could not extract an AI summary or transcript.",
+      "message": "Screener has no AI summary and no transcript for RPEL's latest concall yet. We'll keep checking — it appears here automatically once either is published."
     }
   }
 }
