@@ -1055,8 +1055,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "PREMEXPLN": {
-      "status": "running",
-      "started_at": "2026-12-05T03:23:25.476Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:23:31.382Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SEDEMAC": {
       "status": "failed",
