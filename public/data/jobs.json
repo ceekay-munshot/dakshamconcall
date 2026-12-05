@@ -917,8 +917,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "KPIGREEN": {
-      "status": "running",
-      "started_at": "2026-12-05T03:21:36.718Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:21:42.193Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "MANORAMA": {
       "status": "failed",
