@@ -953,8 +953,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "CONFIPET": {
-      "status": "running",
-      "started_at": "2026-12-05T03:24:22.033Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:24:27.572Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "PNBHOUSING": {
       "status": "failed",
