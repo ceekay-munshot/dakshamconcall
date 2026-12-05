@@ -1097,8 +1097,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "APTUS": {
-      "status": "running",
-      "started_at": "2026-12-05T03:24:02.058Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:24:06.820Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TEXRAIL": {
       "status": "done",
