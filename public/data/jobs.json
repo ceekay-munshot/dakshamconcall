@@ -1115,8 +1115,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "JNPR": {
-      "status": "running",
-      "started_at": "2026-12-05T03:26:21.655Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:26:26.850Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "AVG": {
       "status": "failed",
