@@ -1289,8 +1289,10 @@
       "message": "Screener has no AI summary and no transcript for NLCINDIA's latest concall yet. We'll keep checking — it appears here automatically once either is published."
     },
     "HEG": {
-      "status": "running",
-      "started_at": "2026-12-05T03:25:47.341Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:25:52.843Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "BANKBARODA": {
       "status": "failed",
