@@ -265,8 +265,10 @@
       "message": "Analysis failed for BLUSPRING. Please retry."
     },
     "MANYAVAR": {
-      "status": "running",
-      "started_at": "2026-12-05T03:25:19.865Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:25:25.132Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "URBANCO": {
       "status": "failed",
