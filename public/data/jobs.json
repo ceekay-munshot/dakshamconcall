@@ -425,8 +425,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "AUTOAXLES": {
-      "status": "running",
-      "started_at": "2026-12-05T03:19:23.306Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:19:28.611Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "NESCO": {
       "status": "failed",
