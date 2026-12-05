@@ -1187,8 +1187,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "XTRANET": {
-      "status": "running",
-      "started_at": "2026-12-05T03:25:06.722Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:25:11.984Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "AFFLE": {
       "status": "failed",
