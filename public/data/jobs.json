@@ -1043,8 +1043,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "HINDOILEXP": {
-      "status": "running",
-      "started_at": "2026-12-05T03:22:54.996Z"
+      "status": "failed",
+      "finished_at": "2026-12-05T03:23:01.881Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "AMAGI": {
       "status": "done",
