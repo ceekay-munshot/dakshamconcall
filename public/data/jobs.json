@@ -419,8 +419,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "CLEANMAX": {
-      "status": "running",
-      "started_at": "2026-12-06T18:39:08.602Z"
+      "status": "failed",
+      "finished_at": "2026-12-06T18:39:14.310Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "AUTOAXLES": {
       "status": "failed",
