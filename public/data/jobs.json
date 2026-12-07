@@ -97,8 +97,10 @@
       "message": "Screener has no AI summary and no transcript for 544826's latest concall yet. We'll keep checking — it appears here automatically once either is published."
     },
     "RELIANCE": {
-      "status": "running",
-      "started_at": "2026-12-07T02:58:44.017Z"
+      "status": "failed",
+      "finished_at": "2026-12-07T02:59:03.750Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "INFY": {
       "status": "failed",
