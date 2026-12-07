@@ -175,8 +175,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "APOLLOTYRE": {
-      "status": "running",
-      "started_at": "2026-12-07T03:01:00.591Z"
+      "status": "failed",
+      "finished_at": "2026-12-07T03:01:08.301Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SONACOMS": {
       "status": "failed",
