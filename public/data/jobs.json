@@ -521,8 +521,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "MSUMI": {
-      "status": "running",
-      "started_at": "2026-12-07T03:05:07.931Z"
+      "status": "failed",
+      "finished_at": "2026-12-07T03:05:13.322Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "QPOWER": {
       "status": "failed",
