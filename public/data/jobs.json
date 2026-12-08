@@ -527,8 +527,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "QPOWER": {
-      "status": "running",
-      "started_at": "2026-12-08T07:30:37.823Z"
+      "status": "failed",
+      "finished_at": "2026-12-08T07:30:44.075Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "ZENTEC": {
       "status": "failed",
