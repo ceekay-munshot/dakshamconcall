@@ -617,8 +617,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "UNIPARTS": {
-      "status": "running",
-      "started_at": "2026-12-09T06:29:56.846Z"
+      "status": "failed",
+      "finished_at": "2026-12-09T06:30:02.458Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "AEQUS": {
       "status": "failed",
