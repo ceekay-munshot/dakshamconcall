@@ -851,8 +851,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "MPSLTD": {
-      "status": "running",
-      "started_at": "2026-12-09T06:31:11.229Z"
+      "status": "failed",
+      "finished_at": "2026-12-09T06:31:17.282Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "YESBANK": {
       "status": "failed",
