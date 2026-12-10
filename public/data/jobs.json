@@ -181,8 +181,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SONACOMS": {
-      "status": "running",
-      "started_at": "2026-12-10T00:39:13.075Z"
+      "status": "failed",
+      "finished_at": "2026-12-10T00:39:18.993Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "UNOMINDA": {
       "status": "failed",
