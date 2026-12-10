@@ -629,8 +629,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "COFORGE": {
-      "status": "running",
-      "started_at": "2026-12-10T10:14:14.659Z"
+      "status": "failed",
+      "finished_at": "2026-12-10T10:14:20.937Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "NRBBEARING": {
       "status": "failed",
