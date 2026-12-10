@@ -575,8 +575,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "MOLDTECH": {
-      "status": "running",
-      "started_at": "2026-12-10T00:43:57.979Z"
+      "status": "failed",
+      "finished_at": "2026-12-10T00:44:03.754Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "EMBDL": {
       "status": "failed",
