@@ -139,8 +139,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TVSMOTOR": {
-      "status": "running",
-      "started_at": "2026-12-11T11:23:28.995Z"
+      "status": "failed",
+      "finished_at": "2026-12-11T11:23:35.881Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "ASHOKLEY": {
       "status": "failed",
