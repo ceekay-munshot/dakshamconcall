@@ -863,8 +863,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "LTFOODS": {
-      "status": "running",
-      "started_at": "2026-12-11T11:34:04.204Z"
+      "status": "failed",
+      "finished_at": "2026-12-11T11:34:10.624Z",
+      "error": "Found concalls but could not extract an AI summary or transcript.",
+      "message": "Screener has no AI summary and no transcript for LTFOODS's latest concall yet. We'll keep checking — it appears here automatically once either is published."
     },
     "NATCOPHARM": {
       "status": "failed",
