@@ -223,8 +223,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "BPCL": {
-      "status": "running",
-      "started_at": "2026-12-12T11:43:49.396Z"
+      "status": "failed",
+      "finished_at": "2026-12-12T11:43:55.914Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "JKCEMENT": {
       "status": "failed",
