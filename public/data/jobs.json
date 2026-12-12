@@ -295,8 +295,10 @@
       "message": "Analysis failed for KEC. Please retry."
     },
     "KIRLFER": {
-      "status": "running",
-      "started_at": "2026-12-12T11:47:49.120Z"
+      "status": "failed",
+      "finished_at": "2026-12-12T11:47:55.136Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "VTL": {
       "status": "running",
