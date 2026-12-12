@@ -695,8 +695,10 @@
       "message": "Screener has no AI summary and no transcript for AARTIPHARM's latest concall yet. We'll keep checking — it appears here automatically once either is published."
     },
     "SAMHI": {
-      "status": "running",
-      "started_at": "2026-12-12T11:48:53.089Z"
+      "status": "failed",
+      "finished_at": "2026-12-12T11:48:59.416Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "GREAVESCOT": {
       "status": "failed",
