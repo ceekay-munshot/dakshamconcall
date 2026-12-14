@@ -611,8 +611,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "APOLLO": {
-      "status": "running",
-      "started_at": "2026-12-14T09:56:58.659Z"
+      "status": "failed",
+      "finished_at": "2026-12-14T09:57:04.617Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "UNIPARTS": {
       "status": "failed",
