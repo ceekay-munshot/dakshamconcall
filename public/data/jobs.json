@@ -187,8 +187,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "UNOMINDA": {
-      "status": "running",
-      "started_at": "2026-12-15T15:56:40.410Z"
+      "status": "failed",
+      "finished_at": "2026-12-15T15:56:46.900Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TMCV": {
       "status": "failed",
