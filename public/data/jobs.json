@@ -115,8 +115,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "M&M": {
-      "status": "running",
-      "started_at": "2026-12-16T04:40:55.618Z"
+      "status": "failed",
+      "finished_at": "2026-12-16T04:41:02.122Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "BAJAJ-AUTO": {
       "status": "failed",
