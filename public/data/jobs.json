@@ -449,8 +449,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SBIFUNDS": {
-      "status": "running",
-      "started_at": "2026-12-18T01:18:14.168Z"
+      "status": "failed",
+      "finished_at": "2026-12-18T01:18:20.626Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TORNTPOWER": {
       "status": "failed",
