@@ -1127,8 +1127,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "GMRAIRPORT": {
-      "status": "running",
-      "started_at": "2026-12-19T15:25:55.298Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T15:26:00.587Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SBILIFE": {
       "status": "failed",
