@@ -1223,8 +1223,10 @@
       "message": "Screener has no AI summary and no transcript for MILKYMIST's latest concall yet. We'll keep checking — it appears here automatically once either is published."
     },
     "SYMPHONY": {
-      "status": "running",
-      "started_at": "2026-12-19T15:27:04.379Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T15:27:10.190Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TCS": {
       "status": "failed",
