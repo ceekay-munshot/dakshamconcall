@@ -1541,8 +1541,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "ACC": {
-      "status": "running",
-      "started_at": "2026-12-19T15:30:43.654Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T15:30:49.379Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SHIPROCKET": {
       "status": "done",
