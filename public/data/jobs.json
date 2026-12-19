@@ -295,8 +295,10 @@
       "message": "Analysis failed for KEC. Please retry."
     },
     "KIRLFER": {
-      "status": "running",
-      "started_at": "2026-12-19T01:12:08.662Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T01:12:19.539Z",
+      "error": "Screener daily AI-summary limit reached. [premium account] Limit exceeded Limit: 10 summaries in 30 days. Upgrade to Premium to read more, or try again later. Get Premium Summaries viewed: 113 / 10 in the last 30 days.",
+      "message": "Couldn't fetch KIRLFER's latest concall. Screener daily AI-summary limit reached. [premium account] Limit exceeded Limit: 10 summaries in 30 days. Upgrade to Premium to read more, or try again later. Get Premium Summaries viewed: 113 / 10 in the last 30 days."
     },
     "VTL": {
       "status": "running",
