@@ -1619,8 +1619,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TATACHEM": {
-      "status": "running",
-      "started_at": "2026-12-19T15:31:53.513Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T15:32:00.589Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "INDIQUBE": {
       "status": "failed",
