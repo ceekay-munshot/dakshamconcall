@@ -1295,8 +1295,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "BANKBARODA": {
-      "status": "running",
-      "started_at": "2026-12-19T15:27:38.538Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T15:27:44.334Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "MAHLOG": {
       "status": "failed",
