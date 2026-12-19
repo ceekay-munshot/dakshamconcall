@@ -1637,8 +1637,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "ECLERX": {
-      "status": "running",
-      "started_at": "2026-12-19T15:24:14.855Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T15:24:20.513Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "WELENT": {
       "status": "failed",
