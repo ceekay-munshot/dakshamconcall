@@ -1571,8 +1571,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "HINDALCO": {
-      "status": "running",
-      "started_at": "2026-12-19T15:31:05.496Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T15:31:10.892Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "HORIZONIND": {
       "status": "done",
