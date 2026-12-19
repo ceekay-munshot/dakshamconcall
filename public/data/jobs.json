@@ -133,8 +133,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "EICHERMOT": {
-      "status": "running",
-      "started_at": "2026-12-19T01:00:51.758Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T01:00:58.071Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TVSMOTOR": {
       "status": "failed",
