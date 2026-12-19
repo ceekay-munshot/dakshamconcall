@@ -253,8 +253,10 @@
       "message": "Couldn't fetch 3IINFOLTD's latest concall. Found concalls but could not extract an AI summary or transcript."
     },
     "EPACKPEB": {
-      "status": "running",
-      "started_at": "2026-12-19T15:25:40.436Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T15:25:46.117Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "BLUSPRING": {
       "status": "failed",
