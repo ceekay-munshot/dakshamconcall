@@ -1691,8 +1691,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "RKFORGE": {
-      "status": "running",
-      "started_at": "2026-12-19T15:33:11.702Z"
+      "status": "failed",
+      "finished_at": "2026-12-19T15:33:17.057Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "MASFIN": {
       "status": "failed",
