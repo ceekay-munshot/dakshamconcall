@@ -193,8 +193,10 @@
       "message": "Couldn't fetch UNOMINDA's latest concall. Screener daily AI-summary limit reached. [premium account] Limit exceeded Limit: 10 summaries in 30 days. Upgrade to Premium to read more, or try again later. Get Premium Summaries viewed: 111 / 10 in the last 30 days."
     },
     "TMCV": {
-      "status": "running",
-      "started_at": "2026-12-20T15:36:28.860Z"
+      "status": "failed",
+      "finished_at": "2026-12-20T15:36:34.656Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TMPV": {
       "status": "failed",
