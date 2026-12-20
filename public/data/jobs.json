@@ -187,8 +187,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "UNOMINDA": {
-      "status": "running",
-      "started_at": "2026-12-20T15:36:15.677Z"
+      "status": "failed",
+      "finished_at": "2026-12-20T15:36:27.078Z",
+      "error": "Screener daily AI-summary limit reached. [premium account] Limit exceeded Limit: 10 summaries in 30 days. Upgrade to Premium to read more, or try again later. Get Premium Summaries viewed: 111 / 10 in the last 30 days.",
+      "message": "Couldn't fetch UNOMINDA's latest concall. Screener daily AI-summary limit reached. [premium account] Limit exceeded Limit: 10 summaries in 30 days. Upgrade to Premium to read more, or try again later. Get Premium Summaries viewed: 111 / 10 in the last 30 days."
     },
     "TMCV": {
       "status": "failed",
