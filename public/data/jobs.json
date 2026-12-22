@@ -533,8 +533,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "ZENTEC": {
-      "status": "running",
-      "started_at": "2026-12-22T17:29:38.326Z"
+      "status": "failed",
+      "finished_at": "2026-12-22T17:29:44.659Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "ASTERDM": {
       "status": "failed",
