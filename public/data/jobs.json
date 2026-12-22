@@ -875,8 +875,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "HDFCBANK": {
-      "status": "running",
-      "started_at": "2026-12-22T17:36:02.276Z"
+      "status": "failed",
+      "finished_at": "2026-12-22T17:36:08.603Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "GOKEX": {
       "status": "failed",
