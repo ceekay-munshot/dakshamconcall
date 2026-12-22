@@ -283,8 +283,10 @@
       "message": "Analysis failed for NTPC. Please retry."
     },
     "PINELABS": {
-      "status": "running",
-      "started_at": "2026-12-22T03:03:06.405Z"
+      "status": "failed",
+      "finished_at": "2026-12-22T03:03:12.810Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "KEC": {
       "status": "failed",
