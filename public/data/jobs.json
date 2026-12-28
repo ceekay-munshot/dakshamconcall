@@ -479,8 +479,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "OLAELEC": {
-      "status": "running",
-      "started_at": "2026-12-28T02:02:05.619Z"
+      "status": "failed",
+      "finished_at": "2026-12-28T02:02:12.895Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "ORKLAINDIA": {
       "status": "failed",
