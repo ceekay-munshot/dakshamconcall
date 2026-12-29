@@ -235,8 +235,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "FIVESTAR": {
-      "status": "running",
-      "started_at": "2026-12-29T17:47:36.253Z"
+      "status": "failed",
+      "finished_at": "2026-12-29T17:47:42.952Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "NEULANDLAB": {
       "status": "failed",
