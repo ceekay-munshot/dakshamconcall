@@ -599,8 +599,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "AURIONPRO": {
-      "status": "running",
-      "started_at": "2026-12-30T17:34:42.580Z"
+      "status": "failed",
+      "finished_at": "2026-12-30T17:34:49.871Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "DELHIVERY": {
       "status": "failed",
