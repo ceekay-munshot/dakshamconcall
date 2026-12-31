@@ -845,8 +845,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "STEELCAS": {
-      "status": "running",
-      "started_at": "2026-12-31T02:17:03.747Z"
+      "status": "failed",
+      "finished_at": "2026-12-31T02:17:09.899Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "MPSLTD": {
       "status": "failed",
