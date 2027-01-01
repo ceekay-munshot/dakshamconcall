@@ -199,8 +199,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "TMPV": {
-      "status": "running",
-      "started_at": "2027-01-01T02:24:53.115Z"
+      "status": "failed",
+      "finished_at": "2027-01-01T02:24:59.330Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "DEVYANI": {
       "status": "failed",
