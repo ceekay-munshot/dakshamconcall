@@ -671,8 +671,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SAMMAANCAP": {
-      "status": "running",
-      "started_at": "2027-01-01T02:32:44.136Z"
+      "status": "failed",
+      "finished_at": "2027-01-01T02:32:50.519Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "KPITTECH": {
       "status": "failed",
