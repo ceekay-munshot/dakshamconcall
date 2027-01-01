@@ -725,8 +725,10 @@
       "message": "Screener has no AI summary and no transcript for IFBIND's latest concall yet. We'll keep checking — it appears here automatically once either is published."
     },
     "IKS": {
-      "status": "running",
-      "started_at": "2027-01-01T02:30:58.905Z"
+      "status": "failed",
+      "finished_at": "2027-01-01T02:31:05.154Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "SHILCTECH": {
       "status": "failed",
