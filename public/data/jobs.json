@@ -581,8 +581,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "EMBDL": {
-      "status": "running",
-      "started_at": "2027-01-01T18:07:13.450Z"
+      "status": "failed",
+      "finished_at": "2027-01-01T18:07:19.111Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "AEROPLANE": {
       "status": "failed",
