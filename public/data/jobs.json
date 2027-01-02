@@ -121,8 +121,10 @@
       "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "BAJAJ-AUTO": {
-      "status": "running",
-      "started_at": "2027-01-02T02:24:19.928Z"
+      "status": "failed",
+      "finished_at": "2027-01-02T02:24:26.273Z",
+      "error": "no_current_quarter",
+      "message": "Sorry, can't find Q1 on Screener. Please search for a different company."
     },
     "HEROMOTOCO": {
       "status": "failed",
